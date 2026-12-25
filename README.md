@@ -38,8 +38,8 @@ The tests use a stand-in for Gemini, so they need no key. Set `GEMINI_MODEL` to 
 
 ## Log leads to Google Sheets
 
-1. In a Google Sheet, open **Extensions > Apps Script** and paste in `sheet.gs`.
-2. In **Project Settings > Script Properties**, add `LEADS_TOKEN` with a long random value.
+1. Create a Google Sheet. Then create a project at script.google.com and paste in `sheet.gs`.
+2. In **Project Settings > Script Properties**, add `LEADS_TOKEN` with a long random value and `SHEET_ID` with the ID from the Sheet's URL.
 3. Choose **Deploy > New deployment > Web app**. Execute as yourself, with access for anyone. The token is what keeps strangers out.
 4. Set `SHEETS_WEBHOOK_URL` to the web app URL and `SHEETS_WEBHOOK_TOKEN` to the same token.
 
