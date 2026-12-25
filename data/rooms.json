@@ -1,0 +1,6 @@
+[
+  {"id": "VAN-01", "city": "Vancouver", "title": "Furnished room near Commercial-Broadway station", "rent": 1150, "deposit": 575, "available_from": "2027-01-01", "utilities": "included", "pets": "no"},
+  {"id": "VAN-02", "city": "Vancouver", "title": "Private room with own bathroom, Kitsilano", "rent": 1450, "deposit": 725, "available_from": "2027-02-01", "utilities": "included", "pets": "no"},
+  {"id": "BUR-01", "city": "Burnaby", "title": "Furnished room near Metrotown", "rent": 980, "deposit": 490, "available_from": "2027-01-15", "utilities": "included", "pets": "cats only"},
+  {"id": "SUR-01", "city": "Surrey", "title": "Unfurnished room near King George station", "rent": 820, "deposit": 410, "available_from": "2027-01-01", "utilities": "not included", "pets": "yes"}
+]
